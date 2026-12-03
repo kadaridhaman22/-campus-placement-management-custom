@@ -36,7 +36,7 @@ Create a MySQL database named `smarthire_db`, then set the environment variables
 
 ```bash
 git clone https://github.com/kadaridhaman22/-campus-placement-management-custom.git
-cd -campus-placement-management-custom
+cd -- -campus-placement-management-custom
 mvn clean test
 mvn spring-boot:run
 ```
